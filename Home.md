@@ -11,3 +11,10 @@ source .venv/bin/activate
 
 pip install <package-name>
 
+## Install PAN-OS Python packages
+pip install -r https://raw.githubusercontent.com/PaloAltoNetworks/pan-os-ansible/develop/requirements.txt
+
+pip list | grep pan
+
+pan-os-python                 1.7.3
+pan-python                    0.17.0
