@@ -21,5 +21,7 @@ pan-python                    0.17.0
 
 ## Install the PAN-OS collection of Ansible modules
 ansible-galaxy collection install paloaltonetworks.panos
+
 ansible-galaxy collection list | grep panos
+
 paloaltonetworks.panos 2.11.0
