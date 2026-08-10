@@ -1,11 +1,11 @@
 
-# Onboarding to SCM -Device Disconnection
+# Onboarding to SCM - VM Series Firewalls
 
-1. Bebore onboarding set the 
+1. Before onboarding, set the 
 * Telemetry Region
 * DNS and Time Servers
 * Panorama settings to Cloud Service
-* Commit Changes, and enable advance routing. this will reboot the device.
+* Commit Changes, and enable advanced routing. This will reboot the device.
 
 1. Figure out the current connectivity status of the firewall with SCM.
 **show cloud-management status**
