@@ -25,3 +25,7 @@ ansible-galaxy collection install paloaltonetworks.panos
 ansible-galaxy collection list | grep panos
 
 paloaltonetworks.panos 2.11.0
+
+https://pan.dev/ansible/docs/panos/tutorials/operations-checkready/
+
+
