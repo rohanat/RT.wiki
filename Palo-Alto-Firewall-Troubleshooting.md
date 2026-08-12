@@ -1,3 +1,6 @@
+# Common Commands
+**Restart Management Server**
+software restart process management-server
 
 # Onboarding to SCM - VM Series Firewalls
 
