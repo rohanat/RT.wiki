@@ -5,7 +5,7 @@ software restart process management-server
 
 **Show nat translation**
 
-show session all filter nat destination**
+show session all filter nat destination
 
 # Onboarding to SCM - VM Series Firewalls
 
