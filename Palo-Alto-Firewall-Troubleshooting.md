@@ -1,10 +1,10 @@
 # Common Commands
 **Restart Management Server**
+software restart process management-server
 
 # Show nat translation
-**show session all filter nat destination**
 
-software restart process management-server
+**show session all filter nat destination**
 
 # Onboarding to SCM - VM Series Firewalls
 
